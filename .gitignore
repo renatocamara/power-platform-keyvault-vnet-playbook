@@ -1,0 +1,8 @@
+# Local settings with real tenant, subscription and environment identifiers
+poc.config.json
+*.config.json
+!poc.config.sample.json
+
+# Request bodies and other scratch files created while following the runbooks
+secret-body.json
+*.local.*

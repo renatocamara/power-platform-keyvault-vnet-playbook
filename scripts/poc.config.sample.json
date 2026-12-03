@@ -1,0 +1,20 @@
+{
+  "_comment": "Copy this file to poc.config.json (same folder) and fill in the values. poc.config.json is ignored by git. Command-line parameters override these values. Keys starting with _ are ignored.",
+
+  "TenantId": "contoso.onmicrosoft.com",
+  "SubscriptionId": "00000000-0000-0000-0000-000000000000",
+  "ResourceGroupName": "rg-pp-kv-poc",
+  "KeyVaultName": "kv-pp-poc",
+  "EnvironmentId": "00000000-0000-0000-0000-000000000000",
+
+  "_optional": "The values below are optional. Remove a line to use the built-in default shown here. Regions must be the Azure regions paired with the environment region, in lowercase. Examples: unitedstates = eastus + westus, canada = canadacentral + canadaeast.",
+  "PolicyLocation": "unitedstates",
+  "Region1": "eastus",
+  "Region2": "westus",
+  "NamePrefix": "pp-kv-poc",
+  "Vnet1Prefix": "10.10.0.0/24",
+  "Vnet1DelegatedPrefix": "10.10.0.0/27",
+  "PeSubnetPrefix": "10.10.0.32/27",
+  "Vnet2Prefix": "10.20.0.0/24",
+  "Vnet2DelegatedPrefix": "10.20.0.0/27"
+}
