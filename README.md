@@ -122,6 +122,7 @@ The full list is in [troubleshooting](docs/troubleshooting.md).
 
 ```
 README.md
+LICENSE
 docs/
   01-cloud-flow-key-vault-connector.md   Runbook: build the pattern and test a cloud flow
   02-desktop-flow-credentials.md         Runbook: secret environment variable and desktop flow credential
@@ -139,6 +140,11 @@ scripts/
 - [Create an Azure Key Vault credential](https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-azurekeyvault-credential)
 - [Secure your data (desktop flow guidelines)](https://learn.microsoft.com/en-us/power-automate/guidance/desktop-flow-coding-guidelines/secure-your-data)
 - Script adapted from [prime-computing-lab/power-app-vnet-integration](https://github.com/prime-computing-lab/power-app-vnet-integration)
+
+## License
+
+Released under the [MIT License](LICENSE). You are free to use, copy, adapt and share the runbooks
+and the script, including in your own customer work.
 
 ## Disclaimer
 
